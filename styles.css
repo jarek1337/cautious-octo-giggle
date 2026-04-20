@@ -1,9 +1,11 @@
+/* Global reset for consistent spacing and box sizing */
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
 }
 
+/* Page-level layout and base typography */
 body {
     font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
     background-color: #f7f7f4;
@@ -14,15 +16,17 @@ body {
     padding: 20px;
 }
 
+/* Horizontal wrapper for pricing cards */
 .cards-container {
     display: flex;
     flex-direction: row;
     gap: 24px;
-    flex-wrap: nowrap;
+    flex-wrap: wrap;
     justify-content: center;
     align-items: flex-start;
 }
 
+/* Shared card container style */
 .card {
     display: flex;
     flex-direction: column;
@@ -34,11 +38,13 @@ body {
     flex-shrink: 0;
 }
 
+/* Top content area inside each card */
 .card-top {
     display: flex;
     flex-direction: column;
 }
 
+/* Plan title text */
 .card-title {
     font-size: 22px;
     line-height: 28px;
@@ -47,6 +53,7 @@ body {
     margin-bottom: 8px;
 }
 
+/* Price row with aligned amount and period */
 .card-price {
     font-size: 20px;
     color: rgba(38, 37, 30, 0.5);
@@ -54,32 +61,38 @@ body {
     align-items: baseline;
 }
 
+/* Main price amount */
 .card-price-amount {
     font-size: 22px;
     font-weight: 400;
     color: rgba(38, 37, 30, 0.5);
 }
 
+/* Price period label (e.g., /mo.) */
 .card-price-period {
     font-size: 14px;
     color: rgba(38, 37, 30, 0.5);
 }
 
+/* Spacing below plan details before CTA button */
 .card-content {
     margin-bottom: 32px;
 }
 
+/* Intro line above the feature list */
 .includes-text {
     font-size: 16px;
     color: rgba(38, 37, 30, 0.5);
     margin: 16px 0px;
 }
 
+/* Base styles for feature list */
 .features-list {
     list-style: none;
     padding: 0;
 }
 
+/* Feature row style with icon and text alignment */
 .features-list li {
     display: flex;
     align-items: center;
@@ -88,6 +101,7 @@ body {
     color: #26251e;
 }
 
+/* Checkmark icon in each feature row */
 .checkmark {
     color: #26251e;
     font-size: 14px;
@@ -95,6 +109,7 @@ body {
     font-weight: 400;
 }
 
+/* Shared button styling for card actions */
 .download-button {
     margin-top: auto;
     width: fit-content;
@@ -109,6 +124,7 @@ body {
     transition: background-color 0.2s ease;
 }
 
+/* Hover and active feedback for secondary button */
 .download-button:hover {
     background-color: #D8D6CE;
 }
@@ -117,11 +133,13 @@ body {
     background-color: #D8D6CE;
 }
 
+/* Visual treatment for primary call-to-action */
 .download-button.primary {
     background-color: #111;
     color: #fff;
 }
 
+/* Hover and active feedback for primary button */
 .download-button.primary:hover {
     background-color: #333;
 }
@@ -130,6 +148,7 @@ body {
     background-color: #333;
 }
 
+/* Floating label pinned near the top center */
 .page-label {
     position: fixed;
     top: 16px;
@@ -143,6 +162,7 @@ body {
     box-shadow: 0 2px 8px rgba(0,0,0,0.08);
 }
 
+/* Slightly stronger emphasis for label keyword */
 .page-label strong {
     color: #333;
 }
